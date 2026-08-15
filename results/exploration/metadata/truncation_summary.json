@@ -1,0 +1,8 @@
+{
+  "n_checked": 500,
+  "zero_valid_before_label": 0,
+  "exact_match_count": 317,
+  "truncated_T_min": 19,
+  "truncated_T_max": 65,
+  "truncated_T_mean": 40.704
+}

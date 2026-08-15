@@ -1,0 +1,36 @@
+{
+  "total_samples": 25988,
+  "unique_alert_idx": 14374,
+  "leaking_alert_idx_count": 0,
+  "split_counts_strict": {
+    "train": 18566,
+    "validation": 3721,
+    "test": 3701
+  },
+  "sampling_type_counts": {
+    "positive": 8712,
+    "oldDeforest": 7557,
+    "forest": 5472,
+    "boundary": 2294,
+    "herbaceous": 1780,
+    "agriculture": 152,
+    "shrubs": 21
+  },
+  "state_counts": {
+    "PA": 11604,
+    "MT": 3264,
+    "AM": 2901,
+    "RO": 2875,
+    "AC": 2329,
+    "RR": 1457,
+    "MA": 1048,
+    "AP": 390,
+    "TO": 120
+  },
+  "seq_length_min": 26,
+  "seq_length_max": 64,
+  "seq_length_mean": 39.63333333333333,
+  "label_is_last_frame_count": 12,
+  "label_not_last_frame_count": 1,
+  "label_date_not_found_count": 17
+}

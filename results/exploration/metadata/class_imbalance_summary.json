@@ -1,0 +1,30 @@
+{
+  "n_samples_analyzed": 1500,
+  "overall_positive_pixel_ratio": 0.13061313657407408,
+  "mean_per_sample_positive_fraction": 0.13061313657407408,
+  "zero_positive_samples": 977,
+  "fully_positive_samples": 4,
+  "mean_baseline_to_final_change_fraction": 0.13543547453703705,
+  "vv_stats": {
+    "mean": -8.99852466583252,
+    "std": 3.049793004989624,
+    "min": -49.98169708251953,
+    "max": 15.67271614074707
+  },
+  "vh_stats": {
+    "mean": -15.321036338806152,
+    "std": 3.2365896701812744,
+    "min": -56.53565979003906,
+    "max": 1.6397650241851807
+  },
+  "close_stats_pt": {
+    "mean": [
+      -8.87771987915039,
+      -15.20108699798584
+    ],
+    "std": [
+      2.9824771881103516,
+      3.1364543437957764
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+﻿seed: 42
+device: cuda
+data:
+  raw_dir: data/raw/BraDD-S1TS
+  processed_dir: data/processed
+  splits_dir: data/splits
+project:
+  name: BraDDs-Deforestation-Detection

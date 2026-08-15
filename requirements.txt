@@ -1,0 +1,13 @@
+﻿numpy
+pandas
+scikit-image
+scikit-learn
+matplotlib
+seaborn
+rasterio
+torch
+torchvision
+pyyaml
+tqdm
+opencv-python
+jupyter

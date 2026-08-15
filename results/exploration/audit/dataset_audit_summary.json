@@ -1,0 +1,9 @@
+{
+  "leakage_check": "PASS - no leakage",
+  "n_checked": 800,
+  "corrupt_files": 0,
+  "bad_label_values": 0,
+  "shape_mismatches": 0,
+  "shrinking_disturbance_count": 11,
+  "shrinking_disturbance_pct": 1.375
+}

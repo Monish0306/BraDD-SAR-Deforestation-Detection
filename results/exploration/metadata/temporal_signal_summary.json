@@ -1,0 +1,9 @@
+{
+  "n_analyzed": 39,
+  "vv_drop_inside_mean": 0.21621376276016235,
+  "vh_drop_inside_mean": 0.37841281294822693,
+  "vv_drop_outside_mean": -0.13359183073043823,
+  "vh_drop_outside_mean": -0.026038389652967453,
+  "vv_signal_to_background": 1.6184533834457397,
+  "vh_signal_to_background": 14.532322883605957
+}

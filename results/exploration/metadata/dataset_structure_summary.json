@@ -1,0 +1,19 @@
+{
+  "n_checked": 800,
+  "unique_shapes": [
+    [
+      2,
+      48,
+      48
+    ]
+  ],
+  "seq_len_min": 19,
+  "seq_len_max": 65,
+  "seq_len_mean": 41.16125,
+  "seq_len_p5": 26.0,
+  "seq_len_p95": 64.0,
+  "cadence_min_days": 6,
+  "cadence_max_days": 108,
+  "cadence_mean_days": 9.42363596750599,
+  "nan_inf_file_count": 0
+}
